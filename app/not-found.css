@@ -1,0 +1,131 @@
+
+.not-found-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px;
+  background: #f7f8f5;
+  text-align: center;
+}
+
+.not-found-container {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.not-found-label {
+  display: inline-block;
+  color: #93d22c;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.not-found-container h1 {
+  font-size: clamp(110px, 20vw, 190px);
+  line-height: 0.95;
+  font-weight: 700;
+  color: #171a18;
+  margin: 0;
+  letter-spacing: -10px;
+}
+
+.not-found-divider {
+  width: 65px;
+  height: 4px;
+  background: #93d22c;
+  margin: 30px auto;
+}
+
+.not-found-container h2 {
+  font-size: clamp(26px, 4vw, 38px);
+  color: #171a18;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.not-found-container p {
+  max-width: 510px;
+  margin: 0 auto;
+  color: #686e69;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.not-found-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 35px;
+}
+
+.not-found-home,
+.not-found-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 15px 25px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.not-found-home {
+  background: #93d22c;
+  color: #171a18;
+}
+
+.not-found-home:hover {
+  background: #171a18;
+  color: #fff;
+}
+
+.not-found-contact {
+  border: 1px solid #d5d9d3;
+  color: #171a18;
+}
+
+.not-found-contact:hover {
+  border-color: #93d22c;
+  background: #fff;
+}
+
+.not-found-brand {
+  display: block;
+  margin-top: 75px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: #a1a8a0;
+}
+
+@media (max-width: 600px) {
+  .not-found-page {
+    min-height: 70vh;
+    padding: 75px 20px;
+  }
+
+  .not-found-container h1 {
+    letter-spacing: -5px;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+  }
+
+  .not-found-home,
+  .not-found-contact {
+    width: 100%;
+  }
+
+  .not-found-brand {
+    margin-top: 55px;
+  }
+}
