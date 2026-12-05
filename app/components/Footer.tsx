@@ -122,15 +122,7 @@ export default function Footer() {
 
         <div className="footer-bottom">
          <p>
-  © 2026 Access Maintenance · All rights reserved. Designed and Developed by{" "}
-  <a
-    href="https://socialsimba.com/"
-    target="_blank"
-    rel="noopener noreferrer"
-    className="footer-social-simba"
-  >
-    Social Simba
-  </a>
+  © 2026 Access Maintenance · All rights reserved.
 </p>
 
           <Link href="/privacy">Privacy</Link>
